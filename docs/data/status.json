@@ -1,210 +1,210 @@
 {
- "generated_utc": "2026-12-08T07:48:19+00:00",
- "as_of": "2026-12-08",
+ "generated_utc": "2026-12-09T06:55:33+00:00",
+ "as_of": "2026-12-09",
  "snapshot": {
   "sp500": {
-   "last_date": "2026-12-07",
-   "level": 7222.540039,
-   "pct_1d": -1.0213659290318367,
-   "pct_1w": -1.6636410233286658,
-   "pct_1m": -2.091944633163212,
-   "pct_1y": 5.125467833356989,
-   "abs_1d": -74.52978499999972,
-   "abs_1m": -154.31982399999924,
-   "abs_1y": 352.1401370000003,
-   "drawdown_1y": -7.6275158311376545,
-   "zscore_1y": -0.13238204979218662
+   "last_date": "2026-12-08",
+   "level": 7257.080078,
+   "pct_1d": 0.4782256493351511,
+   "pct_1w": -1.9869818903512249,
+   "pct_1m": -1.623723199633731,
+   "pct_1y": 5.9967826824538495,
+   "abs_1d": 34.540038999999524,
+   "abs_1m": -119.77978499999972,
+   "abs_1y": 410.57031199999983,
+   "drawdown_1y": -7.185766918914094,
+   "zscore_1y": -0.04543434578996717
   },
   "dow": {
-   "last_date": "2026-12-07",
-   "level": 50420.609375,
-   "pct_1d": -0.6701623305825688,
-   "pct_1w": -0.7931749406822619,
-   "pct_1m": -1.6868651106040744,
-   "pct_1y": 5.141532054084341,
-   "abs_1d": -340.17968700000347,
-   "abs_1m": -865.1210940000019,
-   "abs_1y": 2465.621094000002,
-   "drawdown_1y": -7.22828932634515,
-   "zscore_1y": -0.01089631601412672
+   "last_date": "2026-12-08",
+   "level": 50738.800781,
+   "pct_1d": 0.6310740983582086,
+   "pct_1w": -0.385837003970424,
+   "pct_1m": -1.06643638103312,
+   "pct_1y": 6.283039744589813,
+   "abs_1d": 318.1914059999981,
+   "abs_1m": -546.9296880000038,
+   "abs_1y": 2999.4804689999946,
+   "drawdown_1y": -6.64283108967989,
+   "zscore_1y": 0.13856037379289374
   },
   "nasdaq": {
-   "last_date": "2026-12-07",
-   "level": 23826.039062,
-   "pct_1d": -1.491476936926217,
-   "pct_1w": -2.6682717741774,
-   "pct_1m": -3.0651265532325,
-   "pct_1y": 1.0514328064532341,
-   "abs_1d": -360.7402350000011,
-   "abs_1m": -753.3906260000003,
-   "abs_1y": 247.90820299999905,
-   "drawdown_1y": -13.673111745610345,
-   "zscore_1y": -0.6111081090233663
+   "last_date": "2026-12-08",
+   "level": 24026.109375,
+   "pct_1d": 0.8397128556676181,
+   "pct_1w": -3.120725085744336,
+   "pct_1m": -2.2511519592748663,
+   "pct_1y": 2.039458997217003,
+   "abs_1d": 200.07031300000017,
+   "abs_1m": -553.3203130000002,
+   "abs_1y": 480.2089840000008,
+   "drawdown_1y": -12.948213767040418,
+   "zscore_1y": -0.4914431901175167
   },
   "btc": {
-   "last_date": "2026-12-08",
-   "level": 47597.960938,
-   "pct_1d": 0.41036551416524514,
-   "pct_1w": -20.166558288822944,
-   "pct_1m": -36.182630159386264,
-   "pct_1y": -47.48692159001603,
-   "abs_1d": 194.52734399999463,
-   "abs_1m": -26986.687500000007,
-   "abs_1y": -43042.242187,
-   "drawdown_1y": -50.89415983919986,
-   "zscore_1y": -2.5918285754299966
+   "last_date": "2026-12-09",
+   "level": 47653.28125,
+   "pct_1d": 0.5270665794800511,
+   "pct_1w": -19.050608864295647,
+   "pct_1m": -36.6507754068862,
+   "pct_1y": -48.58949007654577,
+   "abs_1d": 249.8476559999981,
+   "abs_1m": -27569.867188000004,
+   "abs_1y": -45038.429688000004,
+   "drawdown_1y": -50.83708700781836,
+   "zscore_1y": -2.590198677019562
   },
   "eth": {
-   "last_date": "2026-12-08",
-   "level": 1441.160034,
-   "pct_1d": -0.0651871531874737,
-   "pct_1w": -13.26949922247188,
-   "pct_1m": -32.05217017051631,
-   "pct_1y": -53.885800678155945,
-   "abs_1d": -0.940063999999893,
-   "abs_1m": -679.8201909999998,
-   "abs_1y": -1684.037964,
-   "drawdown_1y": -57.04085905812657,
-   "zscore_1y": -1.7821311496803571
+   "last_date": "2026-12-09",
+   "level": 1419.050049,
+   "pct_1d": -1.5983667868802787,
+   "pct_1w": -13.73641709022836,
+   "pct_1m": -33.42477014651104,
+   "pct_1y": -57.271878472356065,
+   "abs_1d": -23.050048999999944,
+   "abs_1m": -712.4484860000002,
+   "abs_1y": -1902.064941,
+   "drawdown_1y": -57.69992948710691,
+   "zscore_1y": -1.836687522831574
   },
   "copper": {
-   "last_date": "2026-12-08",
-   "level": 5.6215,
-   "pct_1d": 2.788443956847675,
-   "pct_1w": 2.134811046511631,
-   "pct_1m": -9.593116757799935,
-   "pct_1y": 4.790754031130584,
-   "abs_1d": 0.15249999999999986,
-   "abs_1m": -0.5964999999999998,
-   "abs_1y": 0.25700000000000056,
-   "drawdown_1y": -17.37341074446975,
-   "zscore_1y": -1.2095613428664946
+   "last_date": "2026-12-09",
+   "level": 5.599,
+   "pct_1d": 1.7537482962289852,
+   "pct_1w": 0.1789228842368873,
+   "pct_1m": -11.52721814015959,
+   "pct_1y": 6.840950291002779,
+   "abs_1d": 0.09649999999999981,
+   "abs_1m": -0.7294999999999998,
+   "abs_1y": 0.35850000000000026,
+   "drawdown_1y": -17.704122877930473,
+   "zscore_1y": -1.2733509618015737
   },
   "gold": {
-   "last_date": "2026-12-08",
-   "level": 3804.199951,
-   "pct_1d": 0.512574026337953,
-   "pct_1w": 4.865341742261409,
-   "pct_1m": -6.643106763607564,
-   "pct_1y": -9.803926900498915,
-   "abs_1d": 19.39990200000011,
-   "abs_1m": -270.69995100000006,
-   "abs_1y": -413.5002440000003,
-   "drawdown_1y": -28.470968315687973,
-   "zscore_1y": -1.6253835506650842
+   "last_date": "2026-12-09",
+   "level": 3779.100098,
+   "pct_1d": -0.47404597022556727,
+   "pct_1w": 2.706892186438381,
+   "pct_1m": -8.151656385952123,
+   "pct_1y": -10.790332750079113,
+   "abs_1d": -18.0,
+   "abs_1m": -335.3999020000001,
+   "abs_1y": -457.10009700000046,
+   "drawdown_1y": -28.94291201045529,
+   "zscore_1y": -1.6762722190208486
   },
   "silver": {
-   "last_date": "2026-12-08",
-   "level": 45.84,
-   "pct_1d": 2.70197837303352,
-   "pct_1w": 7.107808776111035,
-   "pct_1m": -11.510918064380093,
-   "pct_1y": -20.663215366538278,
-   "abs_1d": 1.2060010000000005,
-   "abs_1m": -5.963000999999998,
-   "abs_1y": -11.938998999999995,
-   "drawdown_1y": -60.16684115108026,
-   "zscore_1y": -1.7125484106150908
+   "last_date": "2026-12-09",
+   "level": 45.055,
+   "pct_1d": 0.29160359718636286,
+   "pct_1w": 1.8491308180934363,
+   "pct_1m": -14.285440877510103,
+   "pct_1y": -25.119246208500158,
+   "abs_1d": 0.13100000000000023,
+   "abs_1m": -7.508999000000003,
+   "abs_1y": -15.113999,
+   "drawdown_1y": -60.84897530676094,
+   "zscore_1y": -1.7567041511292623
   },
   "eurusd": {
-   "last_date": "2026-12-08",
-   "level": 1.08672,
-   "pct_1d": 0.42165785556069757,
-   "pct_1w": -0.14453828151058667,
-   "pct_1m": -3.2156362606494904,
-   "pct_1y": -6.640939776052345,
-   "abs_1d": 0.004562999999999873,
-   "abs_1m": -0.036106000000000193,
-   "abs_1y": -0.07730199999999998,
-   "drawdown_1y": -9.572927796139686,
-   "zscore_1y": -2.6510664088486133
+   "last_date": "2026-12-09",
+   "level": 1.085541,
+   "pct_1d": -0.14763426439501348,
+   "pct_1w": -0.02818076579849116,
+   "pct_1m": -2.618306887420052,
+   "pct_1y": -6.751999752607918,
+   "abs_1d": -0.0016049999999998565,
+   "abs_1m": -0.029186999999999852,
+   "abs_1y": -0.07860299999999998,
+   "drawdown_1y": -9.671033580636458,
+   "zscore_1y": -2.6511020361213213
   },
   "y3m": {
-   "last_date": "2026-12-04",
-   "level": 4.34,
-   "pct_1d": 0.0,
-   "pct_1w": -0.22988505747125743,
-   "pct_1m": 3.0878859857482066,
-   "pct_1y": 16.981132075471695,
-   "abs_1d": 0.0,
-   "abs_1m": 0.1299999999999999,
-   "abs_1y": 0.6299999999999999,
-   "drawdown_1y": -0.6864988558352492,
-   "zscore_1y": 2.105277442644097
+   "last_date": "2026-12-07",
+   "level": 4.37,
+   "pct_1d": 0.691244239631339,
+   "pct_1w": 1.157407407407396,
+   "pct_1m": 4.2959427207637235,
+   "pct_1y": 17.78975741239892,
+   "abs_1d": 0.03000000000000025,
+   "abs_1m": 0.17999999999999972,
+   "abs_1y": 0.6600000000000001,
+   "drawdown_1y": 0.0,
+   "zscore_1y": 2.2067206255536145
   },
   "y2": {
-   "last_date": "2026-12-04",
+   "last_date": "2026-12-07",
    "level": 4.79,
-   "pct_1d": -1.440329218107006,
-   "pct_1w": 2.1321961620468954,
-   "pct_1m": 4.585152838427953,
-   "pct_1y": 36.07954545454546,
-   "abs_1d": -0.07000000000000028,
-   "abs_1m": 0.20999999999999996,
-   "abs_1y": 1.27,
+   "pct_1d": 0.0,
+   "pct_1w": 1.0548523206751037,
+   "pct_1m": 6.208425720620858,
+   "pct_1y": 34.5505617977528,
+   "abs_1d": 0.0,
+   "abs_1m": 0.28000000000000025,
+   "abs_1y": 1.23,
    "drawdown_1y": -2.6422764227642226,
-   "zscore_1y": 1.5693581356177062
+   "zscore_1y": 1.5549289287726908
   },
   "y5": {
-   "last_date": "2026-12-04",
-   "level": 4.85,
-   "pct_1d": -1.4227642276422814,
-   "pct_1w": 2.320675105485215,
-   "pct_1m": 3.4115138592750283,
-   "pct_1y": 31.793478260869556,
-   "abs_1d": -0.07000000000000028,
-   "abs_1m": 0.15999999999999925,
-   "abs_1y": 1.1699999999999995,
-   "drawdown_1y": -4.715127701375255,
-   "zscore_1y": 1.4311139752062438
+   "last_date": "2026-12-07",
+   "level": 4.84,
+   "pct_1d": -0.20618556701030855,
+   "pct_1w": 1.680672268907557,
+   "pct_1m": 4.31034482758621,
+   "pct_1y": 30.107526881720425,
+   "abs_1d": -0.009999999999999787,
+   "abs_1m": 0.20000000000000018,
+   "abs_1y": 1.1199999999999997,
+   "drawdown_1y": -4.91159135559921,
+   "zscore_1y": 1.3961673231129066
   },
   "y10": {
-   "last_date": "2026-12-04",
+   "last_date": "2026-12-07",
    "level": 5.01,
-   "pct_1d": -1.3779527559055205,
-   "pct_1w": 1.4170040485829816,
-   "pct_1m": 2.244897959183656,
-   "pct_1y": 21.897810218978098,
-   "abs_1d": -0.07000000000000028,
-   "abs_1m": 0.10999999999999943,
-   "abs_1y": 0.8999999999999995,
+   "pct_1d": 0.0,
+   "pct_1w": 1.6227180527383478,
+   "pct_1m": 3.0864197530864113,
+   "pct_1y": 21.014492753623195,
+   "abs_1d": 0.0,
+   "abs_1m": 0.14999999999999947,
+   "abs_1y": 0.8700000000000001,
    "drawdown_1y": -5.649717514124286,
-   "zscore_1y": 1.347834369711432
+   "zscore_1y": 1.3366323653425132
   },
   "y30": {
-   "last_date": "2026-12-04",
+   "last_date": "2026-12-07",
    "level": 5.37,
-   "pct_1d": -0.9225092250922495,
-   "pct_1w": 0.7504690431519689,
-   "pct_1m": 1.7045454545454586,
-   "pct_1y": 12.815126050420167,
-   "abs_1d": -0.04999999999999982,
-   "abs_1m": 0.08999999999999986,
-   "abs_1y": 0.6100000000000003,
+   "pct_1d": 0.0,
+   "pct_1w": 1.1299435028248705,
+   "pct_1m": 2.0912547528517234,
+   "pct_1y": 12.10855949895615,
+   "abs_1d": 0.0,
+   "abs_1m": 0.11000000000000032,
+   "abs_1y": 0.5800000000000001,
    "drawdown_1y": -5.291005291005291,
-   "zscore_1y": 1.2544728811427632
+   "zscore_1y": 1.244215206970887
   },
   "spread_10y_3m": {
-   "last_date": "2026-12-04",
-   "level": 0.67,
-   "pct_1d": -9.459459459459453,
-   "pct_1w": 13.559322033898313,
-   "pct_1m": -2.898550724637672,
-   "pct_1y": 67.5,
-   "abs_1d": -0.06999999999999995,
-   "abs_1m": -0.019999999999999907,
-   "abs_1y": 0.27,
-   "drawdown_1y": -38.53211009174312,
-   "zscore_1y": -0.056106402819993476
+   "last_date": "2026-12-07",
+   "level": 0.64,
+   "pct_1d": -4.477611940298509,
+   "pct_1w": 4.918032786885251,
+   "pct_1m": -4.477611940298509,
+   "pct_1y": 48.837209302325576,
+   "abs_1d": -0.030000000000000027,
+   "abs_1m": -0.030000000000000027,
+   "abs_1y": 0.21000000000000002,
+   "drawdown_1y": -41.28440366972478,
+   "zscore_1y": -0.24283988906350504
   }
  },
  "observations": [
-  "Largest 1-month moves: Bitcoin -36.2%, Ethereum -32.1%, Silver (COMEX) -11.5%.",
-  "More than 10% below 1-year high: Nasdaq Composite (-14%), Bitcoin (-51%), Ethereum (-57%), Copper (COMEX) (-17%), Gold (COMEX) (-28%), Silver (COMEX) (-60%).",
-  "10Y minus 3M spread at +67bp (positive), -2bp over one month.",
+  "Largest 1-month moves: Bitcoin -36.7%, Ethereum -33.4%, Silver (COMEX) -14.3%.",
+  "More than 10% below 1-year high: Nasdaq Composite (-13%), Bitcoin (-51%), Ethereum (-58%), Copper (COMEX) (-18%), Gold (COMEX) (-29%), Silver (COMEX) (-61%).",
+  "10Y minus 3M spread at +64bp (positive), -3bp over one month.",
   "Highest 1Y co-movement: S&P 500 / Nasdaq Composite (+0.97); US Treasury 5Y / US Treasury 10Y (+0.95).",
   "Strongest inverse relationships: Dow Jones Industrial / US Treasury 30Y (-0.27); Dow Jones Industrial / Curve 10Y minus 3M (-0.27).",
-  "4 of 15 alert rules triggered today."
+  "3 of 15 alert rules triggered today."
  ],
  "products": [
   {
@@ -215,57 +215,57 @@
    "tone": "down",
    "paragraphs": [
     "None of the 3 instruments holds above its 200-day average, so the primary trend is down.",
-    "The deepest drawdown from the 1-year high is Nasdaq Composite (-13.7%).",
-    "Over one month the Nasdaq lagged the Dow by 1.4 percentage points, so the market is favouring value and large industrial names."
+    "The deepest drawdown from the 1-year high is Nasdaq Composite (-12.9%).",
+    "Over one month the Nasdaq lagged the Dow by 1.2 percentage points, so the market is favouring value and large industrial names."
    ],
    "items": [
     {
      "key": "sp500",
      "label": "S&P 500",
-     "summary": "S&P 500 closed at 7,222.54 (-1.0% on the day, -2.1% over one month, -5.9% over three). Trend: downtrend; the price is in a mild pullback (5-10% below its 1-year high). RSI is 43, a neutral reading. Recent volatility (27% annualised) is well above its 1-year average (15%).",
+     "summary": "S&P 500 closed at 7,257.08 (+0.5% on the day, -1.6% over one month, -5.0% over three). Trend: downtrend; the price is in a mild pullback (5-10% below its 1-year high). RSI is 47, a neutral reading. Recent volatility (27% annualised) is well above its 1-year average (15%).",
      "trend": "Downtrend",
      "above50": false,
      "above200": false,
-     "ma50": 7550.5687987599995,
-     "ma200": 7368.8255615,
-     "pct_vs_ma200": -1.985194537163415,
-     "rsi": 42.535917962383834,
-     "range_pos": 0.5957252508004184,
-     "vol30": 27.244391119508627,
-     "vol1y": 15.112327725354339,
-     "pct_3m": -5.877093951987888
+     "ma50": 7542.036601500001,
+     "ma200": 7370.92221189,
+     "pct_vs_ma200": -1.5444761268320173,
+     "rsi": 46.68421581046741,
+     "range_pos": 0.6191388935449305,
+     "vol30": 27.191121746020265,
+     "vol1y": 15.118244977096925,
+     "pct_3m": -4.966761543516318
     },
     {
      "key": "dow",
      "label": "Dow Jones Industrial",
-     "summary": "Dow Jones Industrial closed at 50,420.61 (-0.7% on the day, -1.7% over one month, -4.5% over three). Trend: downtrend; the price is in a mild pullback (5-10% below its 1-year high). RSI is 42, a neutral reading. Recent volatility (22% annualised) is well above its 1-year average (14%).",
+     "summary": "Dow Jones Industrial closed at 50,738.80 (+0.6% on the day, -1.1% over one month, -3.1% over three). Trend: downtrend; the price is in a mild pullback (5-10% below its 1-year high). RSI is 50, a neutral reading. Recent volatility (22% annualised) is well above its 1-year average (14%).",
      "trend": "Downtrend",
      "above50": false,
      "above200": false,
-     "ma50": 51463.444296899994,
-     "ma200": 50817.38687501501,
-     "pct_vs_ma200": -0.7807908363940075,
-     "rsi": 41.98410404820883,
-     "range_pos": 0.5721731473034293,
-     "vol30": 21.846397663517834,
-     "vol1y": 14.081158583398523,
-     "pct_3m": -4.481221888688802
+     "ma50": 51448.590078140005,
+     "ma200": 50827.06058595,
+     "pct_vs_ma200": -0.17364727358323284,
+     "rsi": 49.850071767171876,
+     "range_pos": 0.606825157408347,
+     "vol30": 21.924749289902195,
+     "vol1y": 14.09294683498544,
+     "pct_3m": -3.134476293559907
     },
     {
      "key": "nasdaq",
      "label": "Nasdaq Composite",
-     "summary": "Nasdaq Composite closed at 23,826.04 (-1.5% on the day, -3.1% over one month, -9.8% over three). Trend: downtrend; the price is in correction territory (10-20% below its 1-year high). RSI is 45, a neutral reading. Recent volatility (37% annualised) is well above its 1-year average (22%).",
+     "summary": "Nasdaq Composite closed at 24,026.11 (+0.8% on the day, -2.3% over one month, -8.5% over three). Trend: downtrend; the price is in correction territory (10-20% below its 1-year high). RSI is 48, a neutral reading. Recent volatility (37% annualised) is well above its 1-year average (22%).",
      "trend": "Downtrend",
      "above50": false,
      "above200": false,
-     "ma50": 25631.335156240002,
-     "ma200": 25226.50973632,
-     "pct_vs_ma200": -5.551583191485521,
-     "rsi": 44.68078963022486,
-     "range_pos": 0.44545662230056654,
-     "vol30": 37.29281371517573,
-     "vol1y": 21.554470449046995,
-     "pct_3m": -9.82298476378114
+     "ma50": 25575.44972656,
+     "ma200": 25233.50393554,
+     "pct_vs_ma200": -4.784886647626651,
+     "rsi": 47.65520767086442,
+     "range_pos": 0.4748564678516505,
+     "vol30": 37.29669024292798,
+     "vol1y": 21.568354680103862,
+     "pct_3m": -8.483608113232178
     }
    ]
   },
@@ -277,41 +277,41 @@
    "tone": "down",
    "paragraphs": [
     "None of the 2 instruments holds above its 200-day average, so the primary trend is down.",
-    "The deepest drawdown from the 1-year high is Ethereum (-57.0%).",
-    "The ETH/BTC ratio moved +6.5% over one month: Ethereum is outperforming Bitcoin. A falling ratio usually signals a defensive stance inside crypto."
+    "The deepest drawdown from the 1-year high is Ethereum (-57.7%).",
+    "The ETH/BTC ratio moved +5.1% over one month: Ethereum is outperforming Bitcoin. A falling ratio usually signals a defensive stance inside crypto."
    ],
    "items": [
     {
      "key": "btc",
      "label": "Bitcoin",
-     "summary": "Bitcoin closed at 47,597.96 (+0.4% on the day, -36.2% over one month, -39.2% over three). Trend: downtrend; the price is in bear-market territory (more than 20% below its 1-year high). RSI is 25, which is oversold. Recent volatility (80% annualised) is well above its 1-year average (48%).",
+     "summary": "Bitcoin closed at 47,653.28 (+0.5% on the day, -36.7% over one month, -37.8% over three). Trend: downtrend; the price is in bear-market territory (more than 20% below its 1-year high). RSI is 25, which is oversold. Recent volatility (80% annualised) is well above its 1-year average (48%).",
      "trend": "Downtrend",
      "above50": false,
      "above200": false,
-     "ma50": 67750.35250008001,
-     "ma200": 70412.085273475,
-     "pct_vs_ma200": -32.40086449203533,
-     "rsi": 24.949800540637867,
-     "range_pos": 0.0849478893676218,
-     "vol30": 80.12840367241495,
-     "vol1y": 48.40344231189239,
-     "pct_3m": -39.17933709919815
+     "ma50": 67751.45890632001,
+     "ma200": 70412.361875035,
+     "pct_vs_ma200": -32.32256384955087,
+     "rsi": 25.12061270288808,
+     "range_pos": 0.08597403097169608,
+     "vol30": 80.1642079803531,
+     "vol1y": 48.404991768609264,
+     "pct_3m": -37.763552065562536
     },
     {
      "key": "eth",
      "label": "Ethereum",
-     "summary": "Ethereum closed at 1,441.16 (-0.1% on the day, -32.1% over one month, -41.6% over three). Trend: downtrend; the price is in bear-market territory (more than 20% below its 1-year high). RSI is 27, which is oversold. Recent volatility (75% annualised) is in line with its 1-year average (61%).",
+     "summary": "Ethereum closed at 1,419.05 (-1.6% on the day, -33.4% over one month, -41.8% over three). Trend: downtrend; the price is in bear-market territory (more than 20% below its 1-year high). RSI is 26, which is oversold. Recent volatility (75% annualised) is in line with its 1-year average (62%).",
      "trend": "Downtrend",
      "above50": false,
      "above200": false,
-     "ma50": 1950.5419604199997,
-     "ma200": 2071.38969968,
-     "pct_vs_ma200": -30.42545136617032,
-     "rsi": 27.484839426226984,
-     "range_pos": 0.05588716883722324,
-     "vol30": 75.4648859332668,
-     "vol1y": 61.498133171823234,
-     "pct_3m": -41.580446650203974
+     "ma50": 1950.0997607199997,
+     "ma200": 2071.2791497549997,
+     "pct_vs_ma200": -31.489193565828554,
+     "rsi": 26.37467923012406,
+     "range_pos": 0.04497855247143149,
+     "vol30": 75.34214299214622,
+     "vol1y": 61.51386313068795,
+     "pct_3m": -41.772974233168846
     }
    ]
   },
@@ -323,58 +323,58 @@
    "tone": "down",
    "paragraphs": [
     "None of the 3 instruments holds above its 200-day average, so the primary trend is down.",
-    "The deepest drawdown from the 1-year high is Silver (COMEX) (-60.2%).",
-    "The gold/silver ratio is 83.0 (+5.5% over one month). A rising ratio points to defensive positioning; a falling one to risk appetite.",
-    "The copper/gold ratio moved -3.1% over three months, a read of growth worries."
+    "The deepest drawdown from the 1-year high is Silver (COMEX) (-60.8%).",
+    "The gold/silver ratio is 83.9 (+7.2% over one month). A rising ratio points to defensive positioning; a falling one to risk appetite.",
+    "The copper/gold ratio moved +1.0% over three months, a read of growth optimism."
    ],
    "items": [
     {
      "key": "copper",
      "label": "Copper (COMEX)",
-     "summary": "Copper (COMEX) closed at 5.6215 (+2.8% on the day, -9.6% over one month, -17.4% over three). Trend: downtrend; the price is in correction territory (10-20% below its 1-year high). RSI is 39, a neutral reading. Recent volatility (33% annualised) is in line with its 1-year average (29%).",
+     "summary": "Copper (COMEX) closed at 5.5990 (+1.8% on the day, -11.5% over one month, -13.4% over three). Trend: downtrend; the price is in correction territory (10-20% below its 1-year high). RSI is 48, a neutral reading. Recent volatility (32% annualised) is in line with its 1-year average (29%).",
      "trend": "Downtrend",
      "above50": false,
      "above200": false,
-     "ma50": 6.19268,
-     "ma200": 6.207302500000001,
-     "pct_vs_ma200": -9.437311940251025,
-     "rsi": 39.19536726607743,
-     "range_pos": 0.2437619961612286,
-     "vol30": 32.87645984640582,
-     "vol1y": 28.65313762215137,
-     "pct_3m": -17.37341074446975
+     "ma50": 6.17141,
+     "ma200": 6.205087499999999,
+     "pct_vs_ma200": -9.767589901028783,
+     "rsi": 47.67575873991547,
+     "range_pos": 0.211714659685864,
+     "vol30": 31.60661221329492,
+     "vol1y": 28.5781952719881,
+     "pct_3m": -13.421988557290854
     },
     {
      "key": "gold",
      "label": "Gold (COMEX)",
-     "summary": "Gold (COMEX) closed at 3,804.20 (+0.5% on the day, -6.6% over one month, -14.7% over three). Trend: downtrend; the price is in bear-market territory (more than 20% below its 1-year high). RSI is 47, a neutral reading. Recent volatility (32% annualised) is in line with its 1-year average (29%).",
+     "summary": "Gold (COMEX) closed at 3,779.10 (-0.5% on the day, -8.2% over one month, -14.3% over three). Trend: downtrend; the price is in bear-market territory (more than 20% below its 1-year high). RSI is 52, a neutral reading. Recent volatility (32% annualised) is in line with its 1-year average (29%).",
      "trend": "Downtrend",
      "above50": false,
      "above200": false,
-     "ma50": 3965.697988280001,
-     "ma200": 4370.191497764999,
-     "pct_vs_ma200": -12.951184108395674,
-     "rsi": 46.82539682539683,
-     "range_pos": 0.16017750915141427,
-     "vol30": 31.958815684378234,
-     "vol1y": 29.35020288884529,
-     "pct_3m": -14.717425859192945
+     "ma50": 3957.54398928,
+     "ma200": 4363.169999965,
+     "pct_vs_ma200": -13.386365921329801,
+     "rsi": 52.23129748240503,
+     "range_pos": 0.1462563483083748,
+     "vol30": 31.764311258960415,
+     "vol1y": 29.345181636046895,
+     "pct_3m": -14.253618650751164
     },
     {
      "key": "silver",
      "label": "Silver (COMEX)",
-     "summary": "Silver (COMEX) closed at 45.84 (+2.7% on the day, -11.5% over one month, -32.5% over three). Trend: downtrend; the price is in bear-market territory (more than 20% below its 1-year high). RSI is 46, a neutral reading. Recent volatility (57% annualised) is in line with its 1-year average (70%).",
+     "summary": "Silver (COMEX) closed at 45.05 (+0.3% on the day, -14.3% over one month, -29.9% over three). Trend: downtrend; the price is in bear-market territory (more than 20% below its 1-year high). RSI is 50, a neutral reading. Recent volatility (56% annualised) is in line with its 1-year average (70%).",
      "trend": "Downtrend",
      "above50": false,
      "above200": false,
-     "ma50": 51.80287978000001,
-     "ma200": 65.53816976,
-     "pct_vs_ma200": -30.05602663628609,
-     "rsi": 46.48031599416627,
-     "range_pos": 0.07714455525166318,
-     "vol30": 56.85322364109503,
-     "vol1y": 70.00334204715512,
-     "pct_3m": -32.53068893275605
+     "ma50": 51.4722998,
+     "ma200": 65.321579755,
+     "pct_vs_ma200": -31.02585673986047,
+     "rsi": 50.16003369455298,
+     "range_pos": 0.06668179524008132,
+     "vol30": 56.14961026567742,
+     "vol1y": 69.94631106954408,
+     "pct_3m": -29.912572175622497
     }
    ]
   },
@@ -385,24 +385,24 @@
    "status": "Downtrend",
    "tone": "down",
    "paragraphs": [
-    "EUR/USD trades 5.1% below its 200-day average and moved -3.2% over one month, meaning the dollar has strengthened against the euro."
+    "EUR/USD trades 5.2% below its 200-day average and moved -2.6% over one month, meaning the dollar has strengthened against the euro."
    ],
    "items": [
     {
      "key": "eurusd",
      "label": "EUR/USD",
-     "summary": "EUR/USD closed at 1.0867 (+0.4% on the day, -3.2% over one month, -6.5% over three). Trend: downtrend; the price is in a mild pullback (5-10% below its 1-year high). RSI is 33, a neutral reading. Recent volatility (5% annualised) is in line with its 1-year average (6%).",
+     "summary": "EUR/USD closed at 1.0855 (-0.1% on the day, -2.6% over one month, -6.7% over three). Trend: downtrend; the price is in a mild pullback (5-10% below its 1-year high). RSI is 34, a neutral reading. Recent volatility (5% annualised) is in line with its 1-year average (6%).",
      "trend": "Downtrend",
      "above50": false,
      "above200": false,
-     "ma50": 1.11096942,
-     "ma200": 1.145230575,
-     "pct_vs_ma200": -5.109065045700523,
-     "rsi": 32.80523176270971,
-     "range_pos": 0.04487376399970013,
-     "vol30": 5.487908239732919,
-     "vol1y": 5.585251054970282,
-     "pct_3m": -6.537763913937544
+     "ma50": 1.1100071,
+     "ma200": 1.14485429,
+     "pct_vs_ma200": -5.180859303938146,
+     "rsi": 34.02302000548082,
+     "range_pos": 0.03508538883676961,
+     "vol30": 5.448303527330786,
+     "vol1y": 5.589713358034514,
+     "pct_3m": -6.691244350542291
     }
    ]
   },
@@ -413,92 +413,92 @@
    "status": "Yields stable",
    "tone": "neutral",
    "paragraphs": [
-    "The 10Y-2Y spread is +22bp and the 10Y-3M spread is +67bp. The curve is not inverted. Over one month the curve has been flattening: a bear flattener (short rates leading the move, tightening expectations)."
+    "The 10Y-2Y spread is +22bp and the 10Y-3M spread is +64bp. The curve is not inverted. Over one month the curve has been flattening: a bear flattener (short rates leading the move, tightening expectations)."
    ],
    "items": [
     {
      "key": "y3m",
      "label": "US Treasury 3M",
-     "summary": "US Treasury 3M stands at 4.34% (+0bp on the day, +13bp over one month, +43bp over three). Trend: uptrend. It is high against the past year (z-score +2.1).",
+     "summary": "US Treasury 3M stands at 4.37% (+3bp on the day, +18bp over one month, +43bp over three). Trend: uptrend. It is high against the past year (z-score +2.2).",
      "trend": "Uptrend",
      "above50": true,
      "above200": true,
-     "ma50": 4.2612,
-     "ma200": 3.91385,
-     "pct_vs_ma200": 10.88825580949704,
-     "rsi": 54.99999999999996,
-     "range_pos": 0.9599999999999996,
-     "abs_3m": 0.4299999999999997
+     "ma50": 4.264799999999999,
+     "ma200": 3.91725,
+     "pct_vs_ma200": 11.557853085710645,
+     "rsi": 57.14285714285727,
+     "range_pos": 1.0,
+     "abs_3m": 0.43000000000000016
     },
     {
      "key": "y2",
      "label": "US Treasury 2Y",
-     "summary": "US Treasury 2Y stands at 4.79% (-7bp on the day, +21bp over one month, +42bp over three). Trend: uptrend. It is high against the past year (z-score +1.6).",
+     "summary": "US Treasury 2Y stands at 4.79% (+0bp on the day, +28bp over one month, +40bp over three). Trend: uptrend. It is high against the past year (z-score +1.6).",
      "trend": "Uptrend",
      "above50": true,
      "above200": true,
-     "ma50": 4.7416,
-     "ma200": 4.21305,
-     "pct_vs_ma200": 13.694354446303759,
-     "rsi": 42.372881355932215,
+     "ma50": 4.740399999999999,
+     "ma200": 4.219650000000001,
+     "pct_vs_ma200": 13.516523882312503,
+     "rsi": 46.29629629629629,
      "range_pos": 0.9155844155844156,
-     "abs_3m": 0.41999999999999993
+     "abs_3m": 0.40000000000000036
     },
     {
      "key": "y5",
      "label": "US Treasury 5Y",
-     "summary": "US Treasury 5Y stands at 4.85% (-7bp on the day, +16bp over one month, +31bp over three). Trend: pullback within uptrend. It is within its normal 1-year range (z-score +1.4).",
+     "summary": "US Treasury 5Y stands at 4.84% (-1bp on the day, +20bp over one month, +27bp over three). Trend: pullback within uptrend. It is within its normal 1-year range (z-score +1.4).",
      "trend": "Pullback within uptrend",
      "above50": false,
      "above200": true,
-     "ma50": 4.876999999999999,
-     "ma200": 4.34795,
-     "pct_vs_ma200": 11.546820915603906,
-     "rsi": 41.09589041095885,
-     "range_pos": 0.8481012658227847,
-     "abs_3m": 0.3099999999999996
+     "ma50": 4.874,
+     "ma200": 4.353899999999999,
+     "pct_vs_ma200": 11.164702910034684,
+     "rsi": 43.478260869565226,
+     "range_pos": 0.8417721518987342,
+     "abs_3m": 0.2699999999999996
     },
     {
      "key": "y10",
      "label": "US Treasury 10Y",
-     "summary": "US Treasury 10Y stands at 5.01% (-7bp on the day, +11bp over one month, +23bp over three). Trend: pullback within uptrend. It is within its normal 1-year range (z-score +1.3).",
+     "summary": "US Treasury 10Y stands at 5.01% (+0bp on the day, +15bp over one month, +21bp over three). Trend: pullback within uptrend. It is within its normal 1-year range (z-score +1.3).",
      "trend": "Pullback within uptrend",
      "above50": false,
      "above200": true,
-     "ma50": 5.0718,
-     "ma200": 4.634650000000001,
-     "pct_vs_ma200": 8.098777685477842,
-     "rsi": 38.70967741935485,
+     "ma50": 5.0698,
+     "ma200": 4.6393,
+     "pct_vs_ma200": 7.990429590671,
+     "rsi": 40.67796610169492,
      "range_pos": 0.7761194029850746,
-     "abs_3m": 0.22999999999999954
+     "abs_3m": 0.20999999999999996
     },
     {
      "key": "y30",
      "label": "US Treasury 30Y",
-     "summary": "US Treasury 30Y stands at 5.37% (-5bp on the day, +9bp over one month, +13bp over three). Trend: pullback within uptrend. It is within its normal 1-year range (z-score +1.3).",
+     "summary": "US Treasury 30Y stands at 5.37% (+0bp on the day, +11bp over one month, +12bp over three). Trend: pullback within uptrend. It is within its normal 1-year range (z-score +1.2).",
      "trend": "Pullback within uptrend",
      "above50": false,
      "above200": true,
-     "ma50": 5.421600000000001,
-     "ma200": 5.1222,
-     "pct_vs_ma200": 4.837765022841745,
-     "rsi": 40.38461538461541,
+     "ma50": 5.420999999999999,
+     "ma200": 5.12555,
+     "pct_vs_ma200": 4.769244276224027,
+     "rsi": 41.1764705882353,
      "range_pos": 0.7087378640776701,
-     "abs_3m": 0.1299999999999999
+     "abs_3m": 0.1200000000000001
     },
     {
      "key": "spread_10y_3m",
      "label": "Curve 10Y minus 3M",
-     "summary": "Curve 10Y minus 3M stands at 0.67% (-7bp on the day, -2bp over one month, -20bp over three). Trend: downtrend. It is within its normal 1-year range (z-score -0.1).",
+     "summary": "Curve 10Y minus 3M stands at 0.64% (-3bp on the day, -3bp over one month, -22bp over three). Trend: downtrend. It is within its normal 1-year range (z-score -0.2).",
      "trend": "Downtrend",
      "above50": false,
      "above200": false,
-     "ma50": 0.8106000000000002,
-     "ma200": 0.7207999999999999,
-     "pct_vs_ma200": -7.047724750277451,
-     "rsi": 37.09677419354839,
-     "range_pos": 0.4683544303797469,
-     "abs_3m": -0.19999999999999996
+     "ma50": 0.805,
+     "ma200": 0.72205,
+     "pct_vs_ma200": -11.363478983449893,
+     "rsi": 38.33333333333333,
+     "range_pos": 0.43037974683544306,
+     "abs_3m": -0.21999999999999997
     }
    ]
   }
@@ -513,7 +513,7 @@
    "severity": "warning",
    "message": "S&P 500 at least 10% below its 1-year high",
    "series_label": "S&P 500",
-   "value": -7.6275158311376545,
+   "value": -7.185766918914094,
    "triggered": false
   },
   {
@@ -525,7 +525,7 @@
    "severity": "warning",
    "message": "Nasdaq Composite at least 15% below its 1-year high",
    "series_label": "Nasdaq Composite",
-   "value": -13.673111745610345,
+   "value": -12.948213767040418,
    "triggered": false
   },
   {
@@ -537,7 +537,7 @@
    "severity": "warning",
    "message": "Dow Jones at least 10% below its 1-year high",
    "series_label": "Dow Jones Industrial",
-   "value": -7.22828932634515,
+   "value": -6.64283108967989,
    "triggered": false
   },
   {
@@ -549,7 +549,7 @@
    "severity": "info",
    "message": "S&P 500 fell 2% or more in one session",
    "series_label": "S&P 500",
-   "value": -1.0213659290318367,
+   "value": 0.4782256493351511,
    "triggered": false
   },
   {
@@ -561,7 +561,7 @@
    "severity": "warning",
    "message": "Bitcoin at least 30% below its 1-year high",
    "series_label": "Bitcoin",
-   "value": -50.89415983919986,
+   "value": -50.83708700781836,
    "triggered": true
   },
   {
@@ -573,7 +573,7 @@
    "severity": "info",
    "message": "Bitcoin down 5% or more in one day",
    "series_label": "Bitcoin",
-   "value": 0.41036551416524514,
+   "value": 0.5270665794800511,
    "triggered": false
   },
   {
@@ -585,7 +585,7 @@
    "severity": "warning",
    "message": "Ethereum at least 40% below its 1-year high",
    "series_label": "Ethereum",
-   "value": -57.04085905812657,
+   "value": -57.69992948710691,
    "triggered": true
   },
   {
@@ -597,7 +597,7 @@
    "severity": "info",
    "message": "Gold up 5% or more over one month",
    "series_label": "Gold (COMEX)",
-   "value": -6.643106763607564,
+   "value": -8.151656385952123,
    "triggered": false
   },
   {
@@ -609,7 +609,7 @@
    "severity": "warning",
    "message": "Copper down 8% or more over one month",
    "series_label": "Copper (COMEX)",
-   "value": -9.593116757799935,
+   "value": -11.52721814015959,
    "triggered": true
   },
   {
@@ -621,7 +621,7 @@
    "severity": "info",
    "message": "Silver down 4% or more in one session",
    "series_label": "Silver (COMEX)",
-   "value": 2.70197837303352,
+   "value": 0.29160359718636286,
    "triggered": false
   },
   {
@@ -633,7 +633,7 @@
    "severity": "info",
    "message": "EUR/USD up 3% or more over one month (USD weakening)",
    "series_label": "EUR/USD",
-   "value": -3.2156362606494904,
+   "value": -2.618306887420052,
    "triggered": false
   },
   {
@@ -645,8 +645,8 @@
    "severity": "info",
    "message": "EUR/USD down 3% or more over one month (USD strengthening)",
    "series_label": "EUR/USD",
-   "value": -3.2156362606494904,
-   "triggered": true
+   "value": -2.618306887420052,
+   "triggered": false
   },
   {
    "id": "curve_inverted",
@@ -657,7 +657,7 @@
    "severity": "warning",
    "message": "US curve inverted (10Y below 3M)",
    "series_label": "Curve 10Y minus 3M",
-   "value": 0.67,
+   "value": 0.64,
    "triggered": false
   },
   {
@@ -669,7 +669,7 @@
    "severity": "warning",
    "message": "10Y Treasury yield up 50bp or more over one month",
    "series_label": "US Treasury 10Y",
-   "value": 0.10999999999999943,
+   "value": 0.14999999999999947,
    "triggered": false
   },
   {
@@ -681,9 +681,9 @@
    "severity": "warning",
    "message": "10Y Treasury yield down 50bp or more over one month",
    "series_label": "US Treasury 10Y",
-   "value": 0.10999999999999943,
+   "value": 0.14999999999999947,
    "triggered": false
   }
  ],
- "triggered_count": 4
+ "triggered_count": 3
 }
